@@ -84,6 +84,14 @@ This README practices [Handbook 05: UX / Product & Human-Factors Designer](handb
 
 ---
 
+## Template & Reproduction
+
+- [template/handbook-template.md](template/handbook-template.md) — domain-neutral Markdown schema for any field (5 tasks × 10 terms).
+- [REPRODUCE.md](REPRODUCE.md) — terse, end-to-end protocol to generate new handbooks.
+- [resources/](resources/) — local source record ([source-tweet.md](resources/source-tweet.md)), recursive query log ([search-log.md](resources/search-log.md)), and the copied [Pathfinder](resources/pathfinder/SKILL.md) domain primes.
+
+---
+
 ## Contributing
 
 Want to add a profession or tighten a dusty reference? Read [CONTRIBUTING.md](CONTRIBUTING.md).
