@@ -2,7 +2,7 @@
 
 **Stop writing adjectives. Prompt with the field's exact terminology.**
 
-Seven practitioner-grade prompting handbooks covering **35 core tasks** and **350 unlocker terms** grounded strictly in canonical textbooks, industry standards, and established protocols—no speculative preprints.
+Eight practitioner-grade prompting handbooks covering **40 core tasks** and **400 unlocker terms** grounded strictly in canonical textbooks, industry standards, and established protocols—no speculative preprints.
 
 ---
 
@@ -19,6 +19,7 @@ Amateurs ask an LLM to *"make it realistic"* and get generic output. Experts use
 | *"Make this UI look clean"* | `3-tier visual hierarchy`, `Gestalt proximity`, `Tufte data-ink ratio`, `WCAG 4.5:1 contrast` |
 | *"Why is this construction job late?"* | `AACE 29R-03`, `SCL Protocol 2nd Ed.`, `longest path`, `float ownership`, `concurrent delay` |
 | *"Delegate this to subagents cleanly"* | `Auftragstaktik`, `Commander's Intent`, `prescribed limits`, `ICD`, `Little's Law`, `Poka-Yoke` |
+| *"Deslopify this landing page"* | `competitive alternatives`, `Schwartz sophistication`, `MECLABS`, `costly signaling`, `SRM / MDE` |
 
 ---
 
@@ -35,6 +36,7 @@ Pick the profession matching your task. Every handbook contains **5 high-frequen
 | 05 | [UX / Product & Human-Factors](handbooks/05-ux-product-designer.md) | Visual hierarchy · Navigation/IA · Friction reduction · Usability audit · Design systems | Norman, Nielsen, Tufte, Card/Moran/Newell, WCAG 2.2 |
 | 06 | [Construction Company Consultant](handbooks/06-construction-consultant.md) | Delay analysis · Estimating & WIP · Claims & contracts · Procurement risk · Lean/turnaround | SCL Protocol (2nd Ed.), AACE 29R-03/18R-97, FIDIC/NEC4, LPS, CFMA |
 | 07 | [AI Orchestrator / Delivery Lead](handbooks/07-orchestrator-delivery-lead.md) | Mission-order delegation · Decomposition/ICDs · Flow/WIP · Briefbacks · IV&V & post-mortems | ADP 6-0, Simon, Jaques, Aghion & Tirole, Beer, Reinertsen, NASA SEH, Shingo |
+| 08 | [Conversion Copywriter, CRO & Web Strategist](handbooks/08-conversion-design-cro.md) | Positioning · Direct-response copy · CRO teardowns · Content-first typography · Trust & A/B testing | Hopkins, Caples, Schwartz, Ogilvy, Dunford, MECLABS, LIFT, Fogg, Nelson, Bringhurst, Kohavi |
 
 ---
 

@@ -11,3 +11,4 @@ Back to the [main README](../README.md).
 | 05 | [UX / Product & Human-Factors Designer](05-ux-product-designer.md) | 5 | 50 |
 | 06 | [Consultant for Construction Companies](06-construction-consultant.md) | 5 | 50 |
 | 07 | [AI Orchestrator / Delivery Lead](07-orchestrator-delivery-lead.md) | 5 | 50 |
+| 08 | [Conversion Copywriter, CRO & Web Strategist](08-conversion-design-cro.md) | 5 | 50 |
