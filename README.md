@@ -2,7 +2,7 @@
 
 **Stop writing adjectives. Prompt with the field's exact terminology.**
 
-Eight practitioner-grade prompting handbooks covering **40 core tasks** and **400 unlocker terms** grounded strictly in canonical textbooks, industry standards, and established protocols—no speculative preprints.
+Eight practitioner-grade prompting handbooks covering **40 core tasks** and **400 unlocker terms** grounded strictly in canonical textbooks, industry standards, and established protocols.
 
 ---
 
